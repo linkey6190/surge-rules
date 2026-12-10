@@ -1,6 +1,6 @@
 # NAME: AI
 # DESC: ChatGPT + Gemini 远程规则集，供 Surge RULE-SET 引用
-# BUILT: 2026-12-09 04:09:35 UTC
+# BUILT: 2026-12-10 08:21:47 UTC
 # TOTAL: 89
 # SRC: https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/surge/openai.list
 # SRC: https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/surge/google-ai.list
